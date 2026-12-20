@@ -1,0 +1,128 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Account &amp; Data Deletion | Super Frog Jump</title>
+    <meta
+      name="description"
+      content="How to delete your Super Frog Jump account and leaderboard data."
+    />
+    <style>
+      * {
+        box-sizing: border-box;
+      }
+      body {
+        margin: 0;
+        padding: 24px 16px 48px;
+        font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+        background: linear-gradient(180deg, #0b8a8f 0%, #054d46 100%);
+        color: #163326;
+        line-height: 1.65;
+        min-height: 100vh;
+      }
+      .card {
+        max-width: 720px;
+        margin: 0 auto;
+        background: #fcf9e1;
+        border: 4px solid #0c6a3a;
+        border-radius: 24px;
+        padding: 28px 24px 36px;
+        box-shadow: 0 18px 40px rgba(3, 32, 28, 0.38);
+      }
+      h1 {
+        margin: 0 0 8px;
+        font-size: 26px;
+        color: #085530;
+      }
+      h2 {
+        margin: 22px 0 8px;
+        font-size: 18px;
+        color: #085530;
+      }
+      p,
+      li {
+        font-size: 15px;
+        color: #1f3c2f;
+      }
+      ol {
+        padding-left: 20px;
+      }
+      a {
+        color: #087f83;
+        font-weight: 700;
+      }
+      .actions {
+        margin-top: 26px;
+        padding-top: 16px;
+        border-top: 2px solid #d5ce9d;
+        display: flex;
+        flex-wrap: wrap;
+        gap: 12px;
+      }
+      .btn {
+        display: inline-block;
+        padding: 10px 18px;
+        border-radius: 999px;
+        text-decoration: none;
+        font-weight: 800;
+        font-size: 14px;
+        background: linear-gradient(180deg, #49e261 0%, #0b7d31 100%);
+        color: #ffffff;
+        border: 2px solid #064a1d;
+      }
+      .btn-secondary {
+        background: #ffffff;
+        color: #085530;
+        border-color: #0c6a3a;
+      }
+    </style>
+  </head>
+  <body>
+    <main class="card">
+      <h1>Account &amp; Data Deletion — Super Frog Jump</h1>
+      <p>
+        You can delete your <strong>Super Frog Jump</strong> (<code>com.axiomaticplay.superfrogjump</code>)
+        account and associated cloud leaderboard data at any time.
+      </p>
+
+      <h2>1. Delete Cloud Account &amp; Leaderboard Entry</h2>
+      <ol>
+        <li>
+          Send an email to
+          <a href="mailto:axiomaticplay@gmail.com?subject=Super%20Frog%20Jump%20-%20Account%20Deletion%20Request"
+            >axiomaticplay@gmail.com</a
+          >
+          with the subject <strong>“Super Frog Jump - Account Deletion Request”</strong>.
+        </li>
+        <li>
+          Include the email address used for Google Sign-In or your Play Games / Leaderboard display
+          nickname so we can locate your record.
+        </li>
+        <li>
+          We will permanently delete your Firebase Authentication user record and Cloud Firestore
+          leaderboard entry within <strong>7 business days</strong> and confirm by email.
+        </li>
+      </ol>
+
+      <h2>2. Delete Local Device Data</h2>
+      <p>
+        To immediately remove local high scores, unlocked frog skins, and saved preferences on
+        Android, open <em>Settings → Apps → Super Frog Jump → Storage → Clear storage</em> (or
+        uninstall the app). On web, clear site data for this domain in your browser settings.
+      </p>
+
+      <h2>3. What Data Is Deleted vs. Retained</h2>
+      <p>
+        Upon deletion, your Firebase Auth account, display nickname, and leaderboard score are
+        permanently erased. Non-personal, aggregated analytics logs retained by Google Firebase
+        expire automatically according to Google’s standard retention schedule.
+      </p>
+
+      <div class="actions">
+        <a href="./index.html" class="btn">Back to Game</a>
+        <a href="./privacy-policy.html" class="btn btn-secondary">Privacy Policy</a>
+      </div>
+    </main>
+  </body>
+</html>
